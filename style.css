@@ -1,0 +1,22 @@
+/* Calculator Styling */
+.calculator {
+    max-width: 320px;
+    margin: auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 15px;
+}
+
+button {
+    height: 60px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#display {
+    background-color: #fff;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    padding-right: 10px;
+}
